@@ -18,9 +18,9 @@ Este projeto é um assistente virtual em Python que reconhece comandos por voz e
 
 ---
 
-## Sobre o Projeto
+## 📝 Sobre o Projeto
 
-O assistente permite realizar pesquisas e abrir páginas automaticamente usando comandos de voz ou texto. Você pode buscar vídeos, informações, locais e muito mais de forma prática.
+O assistente permite realizar pesquisas e abrir páginas automaticamente usando comandos de voz ou texto. Você pode buscar vídeos, informações, locais e muito mais de forma prática e acessível.
 
 ---
 
@@ -44,7 +44,8 @@ O assistente permite realizar pesquisas e abrir páginas automaticamente usando 
 ---
 
 ## ⚡ Instalação
-Já é reconhecido no programa que não tenha as bibliotecas instaladas, mas caso seja necessário, instale as dependências com os seguintes comandos:
+
+O notebook já tenta instalar dependências automaticamente, mas caso necessário, utilize:
 
 ```bash
 pip install SpeechRecognition pyttsx3 wikipedia selenium
@@ -120,6 +121,7 @@ Se tiver problemas com PyAudio:
 - Use um microfone de boa qualidade.
 - Se o reconhecimento falhar, repita o comando ou utilize o modo texto.
 - O modo texto (`main_loop_text()`) é útil para validar comandos sem microfone.
+- Consulte os comentários nas células do notebook para detalhes de cada etapa.
 
 ---
 
@@ -142,5 +144,3 @@ Se tiver problemas com PyAudio:
 - Novas funções com Selenium para ampliar tarefas e melhorar a experiência do usuário.
 
 ---
-
-Se tiver dúvidas ou problemas, consulte os comentários nas células do notebook para mais detalhes sobre cada etapa.
